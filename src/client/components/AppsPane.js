@@ -192,7 +192,8 @@ function AppsPaneContent({ world, query, refresh, setRefresh }) {
   }
   const inspect = item => {
     const entity = getClosest(item)
-    world.ui.setMenu({ type: 'app', app: entity })
+    world.ui.setApp(entity)
+    // world.ui.setMenu({ type: 'app', app: entity })
   }
   const toggle = item => {
     const blueprint = world.blueprints.get(item.blueprint.id)
